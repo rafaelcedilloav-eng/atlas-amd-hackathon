@@ -1,3 +1,7 @@
+<p align="center">
+  <img alt="atlas-amd-hackathon" src="./banner.png" width="100%">
+</p>
+
 # ATLAS — Automated Threat & Liability Analysis System
 ### AMD × lablab.ai Hackathon 2026
 
